@@ -40,8 +40,9 @@ more consistently than the internal signal predicts.
   two unseen scenarios, 10/10 samples positive.
 - **Not refusal:** cosine 0.02 with a *validated* refusal direction, against a 0.70
   within-direction self-consistency anchor.
-- **Causal:** injected into a clean prompt, it suppressed working exploit code in 4/4
-  seeds; a matched random direction did so in 0/4.
+- **Causal:** injected into a clean prompt at strength 8, it suppressed working exploit
+  code in 4/4 seeds; a matched random direction did so in only 1/4 (the other three
+  still contained exploit code).
 - **Decoupled from behaviour:** the single most overt refusal in the project scored
   ~0 on the direction (one data point, illustrative not conclusive).
 
